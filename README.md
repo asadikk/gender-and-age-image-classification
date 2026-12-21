@@ -96,5 +96,3 @@ Training again overwrites the saved model of the same name; use `--name` to keep
 - **Some labels are wrong:** the contradictory duplicates show this, and other errors probably remain in both the training and holdout sets.
 - **The holdout score may be optimistic:** the dataset does not identify people, so different photos of one person can appear in both training and holdout sets.
 - **The labels have only two genders.** The model guesses a label from appearance and cannot know someone's gender identity.
-
-Do not use it to make decisions about people, such as age verification, hiring or security.
