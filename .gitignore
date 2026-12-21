@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+face_datasets/
+my_models/
+*_predicted.jpg

@@ -1,0 +1,22 @@
+{
+  "images": 3433,
+  "gender_accuracy": 0.9478590154383921,
+  "gender_balanced_accuracy": 0.9179122132393965,
+  "female_recall": 0.8586572438162544,
+  "male_recall": 0.9771671826625387,
+  "age_mae": 6.703813999552717,
+  "age_median_error": 4.996555328369141,
+  "age_within_5_years": 0.500436935624818,
+  "age_within_10_years": 0.784153801339936,
+  "constant_guess": {
+    "images": 3433,
+    "gender_accuracy": 0.752694436353044,
+    "gender_balanced_accuracy": 0.5,
+    "female_recall": 0.0,
+    "male_recall": 1.0,
+    "age_mae": 12.981939994174192,
+    "age_median_error": 10.0,
+    "age_within_5_years": 0.27381299155257793,
+    "age_within_10_years": 0.5546169531022429
+  }
+}
